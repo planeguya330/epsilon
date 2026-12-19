@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Field notes, launches and experiments from an independent model rocketry project.">
+  <title>APOGEE / Model Rocketry</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Epsilon model rocketry home"><img class="brand-logo" src="images/epsilonlogo.png" alt="Epsilon"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav"><a href="#missions">Missions</a><a href="#logbook">Logbook</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal"><p class="eyebrow"><i class="live-dot"></i> INDEPENDENT MODEL ROCKETRY <span>· EST. 2024</span></p>
+        <h1>Small rockets.<br><em>Big sky.</em></h1>
+        <p class="intro">A hands-on flight project exploring the craft, science and small moments that make a launch unforgettable.</p>
+        <div class="hero-actions"><a class="button primary" href="#missions">Explore missions <span>↘</span></a><a class="text-link" href="#about">The project <span>↗</span></a></div>
+        <div class="hero-meta"><span>FIELD 01 — OPEN AIR</span><span>38°43′ N&nbsp; 9°08′ W</span></div>
+      </div>
+      <div class="hero-visual reveal" aria-label="Rocket on a launch pad beneath the night sky">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="planet"></div>
+        <div class="rocket"><div class="nose"></div><div class="body"><span>APG<br>07</span></div><div class="fin fin-left"></div><div class="fin fin-right"></div><div class="nozzle"></div><div class="flame"></div></div>
+        <div class="visual-label"><span>FIG. 01</span><span>VEHICLE / SERIES A</span></div><div class="coordinates">ALT. 000&nbsp; · &nbsp;READY</div>
+      </div>
+      <div class="scroll-hint"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+    <section class="mission section-wrap" id="missions">
+      <div class="section-heading reveal"><div><p class="eyebrow">01 / FLIGHT PLAN</p><h2>Next on the pad<span class="accent">.</span></h2></div><span class="section-note">UPCOMING LAUNCH</span></div>
+      <article class="launch-card reveal"><div class="launch-main"><div class="launch-date"><span class="date-day">—</span><span class="date-month">DATE TBC</span></div><div class="launch-info"><p class="eyebrow">MISSION 004 <span class="status-pill">PLANNING</span></p><h3>Project name goes here</h3><p>A short description of the rocket, the goal for this flight, or what you’re testing.</p></div></div><div class="launch-spec"><div><span>VEHICLE</span><strong>Rocket name</strong></div><div><span>MOTOR</span><strong>Motor class</strong></div><div><span>LOCATION</span><strong>Launch site</strong></div><div><span>WINDOW</span><strong>Weather dependent</strong></div></div><a class="launch-link" href="#contact" aria-label="Ask about this launch">↗</a></article>
+      <p class="edit-hint"><span>✳</span> Make this yours: edit the mission details in <code>index.html</code>. Duplicate the launch card to add another.</p>
+    </section>
+    <section class="logbook section-wrap" id="logbook"><div class="section-heading reveal"><div><p class="eyebrow">02 / FLIGHT LOG</p><h2>From the field<span class="accent">.</span></h2></div><a class="text-link" href="#contact">Share a flight <span>↗</span></a></div>
+      <div class="cards">
+        <article class="flight-card reveal"><div class="photo photo-one"><span class="photo-placeholder">ADD YOUR PHOTO<br><small>images/launch-01.jpg</small></span><span class="photo-index">01 / 03</span></div><div class="card-caption"><div><span class="eyebrow">MISSION 003 · 12 OCT 2026</span><h3>First light</h3><p>First flight of the rebuilt airframe. Smooth boost, clean recovery.</p></div><span class="altitude">248 <small>M</small></span></div></article>
+        <article class="flight-card reveal"><div class="photo photo-two"><span class="photo-placeholder">ADD YOUR PHOTO<br><small>images/launch-02.jpg</small></span><span class="photo-index">02 / 03</span></div><div class="card-caption"><div><span class="eyebrow">MISSION 002 · 24 AUG 2026</span><h3>Wind check</h3><p>A calm morning, a new motor, and a little more confidence.</p></div><span class="altitude">196 <small>M</small></span></div></article>
+        <article class="flight-card reveal"><div class="photo photo-three"><span class="photo-placeholder">ADD YOUR PHOTO<br><small>images/launch-03.jpg</small></span><span class="photo-index">03 / 03</span></div><div class="card-caption"><div><span class="eyebrow">MISSION 001 · 02 JUN 2026</span><h3>First launch</h3><p>The one that got the project off the ground. Literally.</p></div><span class="altitude">— <small>M</small></span></div></article>
+      </div>
+    </section>
+    <section class="about section-wrap" id="about"><div class="about-grid reveal"><div><p class="eyebrow">03 / WHY WE FLY</p><h2>Curiosity,<br><em>with a countdown.</em></h2></div><div class="about-copy"><p>Apogee is a personal model rocketry project about learning by building, testing and getting out to the launch field. Every flight is a chance to understand one more thing.</p><p>From workshop sketches to recovery walks, this is a living record of the process—shared in the hope it gets more people looking up.</p><div class="about-stats"><div><strong>03</strong><span>FLIGHTS LOGGED</span></div><div><strong>∞</strong><span>THINGS TO LEARN</span></div></div></div></div></section>
+    <section class="contact section-wrap" id="contact"><div class="contact-inner reveal"><p class="eyebrow">04 / OPEN CHANNEL</p><h2>Have a question?<br><em>Let’s talk rockets.</em></h2><p>Want to compare notes, ask about a build, or come along for a launch?</p><a class="button primary" href="mailto:hello@example.com">hello@example.com <span>↗</span></a><span class="contact-foot">REPLACE WITH YOUR EMAIL ADDRESS</span></div><div class="contact-stamp">END<br>TRANSMISSION <span>✳</span></div></section>
+  </main>
+  <footer><a class="wordmark" href="#home" aria-label="Epsilon model rocketry home"><img class="brand-logo" src="images/epsilonlogo.png" alt="Epsilon"></a><span>BUILT ON EARTH · LOOKING UP</span><a href="#home">BACK TO TOP ↑</a></footer>
+</body>
+</html>
